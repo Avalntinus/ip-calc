@@ -1,0 +1,16 @@
+{
+  "name": "ip-calc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline IPv4 subnet calculator for the Amazfit Active 2 (Zepp OS mini app).",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "preview": "zeus preview",
+    "build": "zeus build"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}

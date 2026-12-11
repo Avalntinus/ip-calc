@@ -1,0 +1,44 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 0,
+    "appName": "IP Calc",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "0.1.0"
+    },
+    "icon": "icon.png",
+    "vender": "zepp",
+    "description": "Offline IPv4 subnet calculator for your wrist"
+  },
+  "permissions": ["device:os.local_storage"],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "4.0",
+      "target": "4.2",
+      "minVersion": "4.0"
+    }
+  },
+  "targets": {
+    "default": {
+      "module": {
+        "page": {
+          "pages": ["page/index/index"]
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 480
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "IP Calc"
+    }
+  },
+  "defaultLanguage": "en-US"
+}
