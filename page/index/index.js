@@ -301,7 +301,7 @@ Page({
         y: this.Y(rowY),
         w: this.k(170),
         h: this.k(26),
-        text_size: this.k(22),
+        text_size: this.k(24),
         color: COLOR.text,
         align_h: align.RIGHT,
         align_v: align.CENTER_V,
@@ -353,10 +353,10 @@ Page({
       12
     )
     this.setValue(this.rangeText, formatRange(r.hostMin, r.hostMax), 420, 24, 15)
-    this.setValue(this.maskText, intToIp(r.mask), 170, 22, 16)
-    this.setValue(this.wildcardText, intToIp(r.wildcard), 170, 22, 16)
-    this.setValue(this.broadcastText, intToIp(r.broadcast), 170, 22, 16)
-    this.setValue(this.hostsText, formatHosts(r.hosts), 170, 22, 16)
+    this.setValue(this.maskText, intToIp(r.mask), 170, 24, 16)
+    this.setValue(this.wildcardText, intToIp(r.wildcard), 170, 24, 16)
+    this.setValue(this.broadcastText, intToIp(r.broadcast), 170, 24, 16)
+    this.setValue(this.hostsText, formatHosts(r.hosts), 170, 24, 16)
   },
 
   saveAndUpdate() {
