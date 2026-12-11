@@ -12,7 +12,7 @@
     "vender": "zepp",
     "description": "Offline IPv4 subnet calculator for your wrist"
   },
-  "permissions": ["device:os.local_storage"],
+  "permissions": ["data:os.device.info", "device:os.local_storage"],
   "runtime": {
     "apiVersion": {
       "compatible": "4.0",
