@@ -42,7 +42,6 @@ const COLOR = {
   press: 0x2c2c2e,
   text: 0xffffff,
   label: 0x8e8e93,
-  muted: 0x6c6c70,
   accent: 0x0a84ff,
   divider: 0x2c2c2e
 }
@@ -147,7 +146,7 @@ Page({
       w: W,
       h: this.k(16),
       text_size: this.k(13),
-      color: COLOR.muted,
+      color: COLOR.label,
       align_h: align.CENTER_H,
       align_v: align.CENTER_V,
       text: 'IP CALC'

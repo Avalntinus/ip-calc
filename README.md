@@ -1,6 +1,6 @@
 # IP Calc
 
-Kalkulator subnet IPv4 offline untuk **Amazfit Active 2 Round** (466×466, Zepp OS 5 / API_LEVEL 4.2). Dibuat sebagai mini app Zepp OS; tidak butuh HP, server, API key, atau koneksi internet.
+Kalkulator subnet IPv4 offline untuk **Amazfit Active 2 Round** (466×466, Zepp OS 5 / API_LEVEL 4.2). Dibuat sebagai mini app Zepp OS. Setelah terpasang, tidak butuh HP, server, API key, atau koneksi internet.
 
 ![Mockup UI IP Calc](docs/preview.png)
 
@@ -35,7 +35,7 @@ Kasus khusus dihitung dengan benar:
 
 ## Prasyarat
 
-- Amazfit Active 2 Round (atau jam Zepp OS 4.0+ lain dengan layar bulat).
+- Amazfit Active 2 Round (target utama; layout 466px diskalakan untuk layar bulat lain).
 - HP Android + app Zepp, jam sudah ter-pair.
 - Node.js 18+.
 - Akun developer Zepp gratis: <https://console.zepp.com>.
